@@ -1,0 +1,24 @@
+﻿# Virtual environment
+venv/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+
+# Persisted embeddings / large binary data (do not track)
+*.npy
+*.npz
+chunks.json
+embeddings.npy
+
+# Chroma / DB stores
+chromadb_store/
+chroma_db/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secret files
+.env
